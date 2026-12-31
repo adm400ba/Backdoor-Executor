@@ -29,7 +29,7 @@ writefile(Scripts_File, Scripts_File_Url)
 
 -- Gui2Lua source reconstruction
 
--- Instances: 71 | Scripts: 6 | Modules: 0 | Tags: 0
+-- Instances: 76 | Scripts: 6 | Modules: 0 | Tags: 0
 -- StarterGui.ScreenGui
 local ScreenGui = Instance.new("ScreenGui");
 -- StarterGui.ScreenGui.Frame
@@ -106,22 +106,32 @@ local UICorner9 = Instance.new("UICorner");
 local UIStroke8 = Instance.new("UIStroke");
 -- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.ScriptName
 local ScriptName = Instance.new("TextLabel");
--- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.ExecuteScript
-local ExecuteScript = Instance.new("TextButton");
--- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.ExecuteScript.UICorner
-local UICorner10 = Instance.new("UICorner");
--- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.ExecuteScript.UIStroke
-local UIStroke9 = Instance.new("UIStroke");
--- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.OpenInEditor
-local OpenInEditor = Instance.new("TextButton");
--- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.OpenInEditor.UICorner
-local UICorner11 = Instance.new("UICorner");
--- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.OpenInEditor.UIStroke
-local UIStroke10 = Instance.new("UIStroke");
--- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.UIListLayout
-local UIListLayout = Instance.new("UIListLayout");
--- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.UIPadding
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.UIPadding
 local UIPadding = Instance.new("UIPadding");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.Buttons
+local Buttons = Instance.new("Frame");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.Buttons.ExecuteScript
+local ExecuteScript = Instance.new("TextButton");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.Buttons.ExecuteScript.UICorner
+local UICorner10 = Instance.new("UICorner");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.Buttons.ExecuteScript.UIStroke
+local UIStroke9 = Instance.new("UIStroke");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.Buttons.OpenInEditor
+local OpenInEditor = Instance.new("TextButton");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.Buttons.OpenInEditor.UICorner
+local UICorner11 = Instance.new("UICorner");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.Buttons.OpenInEditor.UIStroke
+local UIStroke10 = Instance.new("UIStroke");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.UIListLayout
+local UIListLayout = Instance.new("UIListLayout");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.ScriptDescription
+local ScriptDescription = Instance.new("TextLabel");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.ExampleScript.Divider
+local Divider = Instance.new("Frame");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.UIListLayout
+local UIListLayout2 = Instance.new("UIListLayout");
+-- StarterGui.ScreenGui.Frame.Tab2.ScrollingFrame.UIPadding
+local UIPadding2 = Instance.new("UIPadding");
 -- StarterGui.ScreenGui.Frame.Tab2.NoResultsFound
 local NoResultsFound = Instance.new("TextLabel");
 -- StarterGui.ScreenGui.Frame.Indicator
@@ -373,6 +383,7 @@ ScrollingFrame["ScrollBarImageTransparency"] = 1;
 ScrollingFrame["ScrollBarThickness"] = 0;
 ScrollingFrame["ScrollingDirection"] = Enum.ScrollingDirection.Y;
 ScrollingFrame["Size"] = UDim2.new(0, 392, 0, 171);
+ExampleScript["AutomaticSize"] = Enum.AutomaticSize.Y;
 ExampleScript["BackgroundColor3"] = Color3.new(0.11764705926179886, 0.11764705926179886, 0.11764705926179886);
 ExampleScript["BorderColor3"] = Color3.new(0, 0, 0);
 ExampleScript["BorderSizePixel"] = 0;
@@ -387,6 +398,7 @@ UICorner9["TopRightRadius"] = UDim.new(0, 20);
 UIStroke8["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
 UIStroke8["Color"] = Color3.new(1, 1, 1);
 ScriptName["AutoLocalize"] = false;
+ScriptName["AutomaticSize"] = Enum.AutomaticSize.Y;
 ScriptName["BackgroundColor3"] = Color3.new(1, 1, 1);
 ScriptName["BackgroundTransparency"] = 1;
 ScriptName["BorderColor3"] = Color3.new(0, 0, 0);
@@ -394,18 +406,31 @@ ScriptName["BorderSizePixel"] = 0;
 ScriptName["ClipsDescendants"] = true;
 ScriptName["FontFace"] = Font.new("rbxasset://fonts/families/Montserrat.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal);
 ScriptName["Name"] = "ScriptName";
-ScriptName["Position"] = UDim2.new(0, 10, 0, 0);
-ScriptName["Size"] = UDim2.new(0, 357, 0, 32);
-ScriptName["Text"] = "Script name";
+ScriptName["Position"] = UDim2.new(0, 17, 0, 0);
+ScriptName["RichText"] = true;
+ScriptName["Size"] = UDim2.new(0, 350, 0, 24);
+ScriptName["Text"] = "";
 ScriptName["TextColor3"] = Color3.new(1, 1, 1);
 ScriptName["TextSize"] = 30;
+ScriptName["TextWrapped"] = true;
 ScriptName["TextXAlignment"] = Enum.TextXAlignment.Left;
+UIPadding["PaddingBottom"] = UDim.new(0, 12);
+UIPadding["PaddingTop"] = UDim.new(0, 4);
+Buttons["BackgroundColor3"] = Color3.new(1, 1, 1);
+Buttons["BackgroundTransparency"] = 1;
+Buttons["BorderColor3"] = Color3.new(0, 0, 0);
+Buttons["BorderSizePixel"] = 0;
+Buttons["LayoutOrder"] = 4;
+Buttons["Name"] = "Buttons";
+Buttons["Position"] = UDim2.new(0, 10, 0, 31);
+Buttons["Size"] = UDim2.new(0, 346, 0, 40);
 ExecuteScript["BackgroundColor3"] = Color3.new(0.11764705926179886, 0.11764705926179886, 0.11764705926179886);
 ExecuteScript["BorderColor3"] = Color3.new(0, 0, 0);
 ExecuteScript["BorderSizePixel"] = 0;
 ExecuteScript["FontFace"] = Font.new("rbxasset://fonts/families/BuilderSans.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+ExecuteScript["LayoutOrder"] = 1;
 ExecuteScript["Name"] = "ExecuteScript";
-ExecuteScript["Position"] = UDim2.new(0, 10, 0, 32);
+ExecuteScript["Position"] = UDim2.new(0, 0, 0, 2);
 ExecuteScript["Size"] = UDim2.new(0, 166, 0, 38);
 ExecuteScript["Text"] = "Execute";
 ExecuteScript["TextColor3"] = Color3.new(1, 1, 1);
@@ -420,8 +445,9 @@ OpenInEditor["BackgroundColor3"] = Color3.new(0.11764705926179886, 0.11764705926
 OpenInEditor["BorderColor3"] = Color3.new(0, 0, 0);
 OpenInEditor["BorderSizePixel"] = 0;
 OpenInEditor["FontFace"] = Font.new("rbxasset://fonts/families/BuilderSans.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+OpenInEditor["LayoutOrder"] = 2;
 OpenInEditor["Name"] = "OpenInEditor";
-OpenInEditor["Position"] = UDim2.new(0, 190, 0, 32);
+OpenInEditor["Position"] = UDim2.new(0, 180, 0, 2);
 OpenInEditor["Size"] = UDim2.new(0, 166, 0, 38);
 OpenInEditor["Text"] = "Open in editor";
 OpenInEditor["TextColor3"] = Color3.new(1, 1, 1);
@@ -433,10 +459,40 @@ UICorner11["TopRightRadius"] = UDim.new(0, 20);
 UIStroke10["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
 UIStroke10["Color"] = Color3.new(1, 1, 1);
 UIListLayout["HorizontalAlignment"] = Enum.HorizontalAlignment.Center;
-UIListLayout["Padding"] = UDim.new(0, 8);
+UIListLayout["Padding"] = UDim.new(0, 2);
 UIListLayout["SortOrder"] = Enum.SortOrder.LayoutOrder;
-UIPadding["PaddingBottom"] = UDim.new(0, 4);
-UIPadding["PaddingTop"] = UDim.new(0, 4);
+UIListLayout["Wraps"] = true;
+ScriptDescription["AutoLocalize"] = false;
+ScriptDescription["AutomaticSize"] = Enum.AutomaticSize.Y;
+ScriptDescription["BackgroundColor3"] = Color3.new(1, 1, 1);
+ScriptDescription["BackgroundTransparency"] = 1;
+ScriptDescription["BorderColor3"] = Color3.new(0, 0, 0);
+ScriptDescription["BorderSizePixel"] = 0;
+ScriptDescription["ClipsDescendants"] = true;
+ScriptDescription["FontFace"] = Font.new("rbxasset://fonts/families/BuilderSans.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+ScriptDescription["LayoutOrder"] = 2;
+ScriptDescription["Name"] = "ScriptDescription";
+ScriptDescription["Position"] = UDim2.new(0, 17, 0, 0);
+ScriptDescription["Size"] = UDim2.new(0, 350, 0, 1);
+ScriptDescription["Text"] = "eita";
+ScriptDescription["TextColor3"] = Color3.new(1, 1, 1);
+ScriptDescription["TextSize"] = 20;
+ScriptDescription["TextWrapped"] = true;
+ScriptDescription["TextXAlignment"] = Enum.TextXAlignment.Left;
+ScriptDescription["Visible"] = false;
+Divider["BackgroundColor3"] = Color3.new(1, 1, 1);
+Divider["BorderColor3"] = Color3.new(0, 0, 0);
+Divider["BorderSizePixel"] = 0;
+Divider["LayoutOrder"] = 1;
+Divider["Name"] = "Divider";
+Divider["Position"] = UDim2.new(0, 0, 0, -146);
+Divider["Size"] = UDim2.new(0, 352, 0, 1);
+Divider["Visible"] = false;
+UIListLayout2["HorizontalAlignment"] = Enum.HorizontalAlignment.Center;
+UIListLayout2["Padding"] = UDim.new(0, 8);
+UIListLayout2["SortOrder"] = Enum.SortOrder.LayoutOrder;
+UIPadding2["PaddingBottom"] = UDim.new(0, 4);
+UIPadding2["PaddingTop"] = UDim.new(0, 4);
 NoResultsFound["BackgroundColor3"] = Color3.new(1, 1, 1);
 NoResultsFound["BackgroundTransparency"] = 1;
 NoResultsFound["BorderColor3"] = Color3.new(0, 0, 0);
@@ -595,14 +651,19 @@ CloseButton.Parent = Frame;
 UICorner12.Parent = Indicator;
 Indicator.Parent = Frame;
 NoResultsFound.Parent = Tab2;
-UIPadding.Parent = ScrollingFrame;
-UIListLayout.Parent = ScrollingFrame;
+UIPadding2.Parent = ScrollingFrame;
+UIListLayout2.Parent = ScrollingFrame;
+Divider.Parent = ExampleScript;
+ScriptDescription.Parent = ExampleScript;
+UIListLayout.Parent = ExampleScript;
 UIStroke10.Parent = OpenInEditor;
 UICorner11.Parent = OpenInEditor;
-OpenInEditor.Parent = ExampleScript;
+OpenInEditor.Parent = Buttons;
 UIStroke9.Parent = ExecuteScript;
 UICorner10.Parent = ExecuteScript;
-ExecuteScript.Parent = ExampleScript;
+ExecuteScript.Parent = Buttons;
+Buttons.Parent = ExampleScript;
+UIPadding.Parent = ExampleScript;
 ScriptName.Parent = ExampleScript;
 UIStroke8.Parent = ExampleScript;
 UICorner9.Parent = ExampleScript;
@@ -944,40 +1005,62 @@ local function updateNoResults()
 	NoResultsFound.Visible = not anyVisible
 end
 
-function CreateScript(scriptname, content)
-	local newFrame = ExampleScript:Clone()
-	newFrame.Name = scriptname
-	newFrame.Parent = ScrollingFrame
-	newFrame.Visible = true
+function CreateScript(data)
+    if not data or not data.Title or not data.Content then return end
 
-	local nameLabel = newFrame:FindFirstChild("ScriptName")
-	if nameLabel then
-		nameLabel.Text = scriptname
-	end
+    local scriptname = data.Title
+    local scriptdescription = data.Description
+    local content = data.Content
 
-	local execBtn = newFrame:FindFirstChild("ExecuteScript")
-	if execBtn then
-		execBtn.MouseButton1Click:Connect(function()
-			execute(content)
-		end)
-	end
+    local newFrame = ExampleScript:Clone()
+    newFrame.Name = scriptname
+    newFrame.Parent = ScrollingFrame
+    newFrame.Visible = true
 
-	local openBtn = newFrame:FindFirstChild("OpenInEditor")
-	if openBtn then
-		openBtn.MouseButton1Click:Connect(function()
-			TextBox.Text = content
-			setTab(1)
-		end)
-	end
+    local nameLabel = newFrame:FindFirstChild("ScriptName")
+    if nameLabel then
+        nameLabel.Text = scriptname
+    end
 
-	table.insert(scripts, {
-		name = scriptname,
-		content = content,
-		frame = newFrame
-	})
+    local divider = newFrame:FindFirstChild("Divider")
+    if divider then
+        divider.Visible = scriptdescription ~= nil
+    end
 
-	updateNoResults()
-	return newFrame
+    local descriptionLabel = newFrame:FindFirstChild("ScriptDescription")
+    if descriptionLabel then
+        descriptionLabel.Visible = scriptdescription ~= nil
+        if scriptdescription then
+            descriptionLabel.Text = scriptdescription
+        end
+    end
+
+    local buttons = newFrame:FindFirstChild("Buttons")
+
+    local execBtn = buttons and buttons:FindFirstChild("ExecuteScript")
+    if execBtn then
+        execBtn.MouseButton1Click:Connect(function()
+            execute(content)
+        end)
+    end
+
+    local openBtn = buttons and buttons:FindFirstChild("OpenInEditor")
+    if openBtn then
+        openBtn.MouseButton1Click:Connect(function()
+            TextBox.Text = content
+            setTab(1)
+        end)
+    end
+
+    table.insert(scripts, {
+        name = scriptname,
+        description = scriptdescription,
+        content = content,
+        frame = newFrame
+    })
+
+    updateNoResults()
+    return newFrame
 end
 
 function LoadScripts()
