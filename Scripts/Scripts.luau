@@ -1,3 +1,6 @@
+local Players = cloneref(game:GetService("Players"))
+local LocalPlayer = Players.LocalPlayer
+
 CreateScript({
     Title = "Goner",
     Description = "Test",
